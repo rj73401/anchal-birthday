@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>HAPPY BIRTHDAY ANCHAL ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= GLOBAL ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+    font-family:'Poppins',sans-serif;
+    background:#66545e;
+}
+
+/* ================= BACKGROUND ================= */
+
+.bg{
+    position:fixed;
+    inset:0;
+    z-index:-100;
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(238,169,144,0.35) 0%,
+    transparent 28%),
+
+    radial-gradient(circle at bottom right,
+    rgba(246,224,181,0.38) 0%,
+    transparent 30%),
+
+    linear-gradient(
+    135deg,
+    #66545e 0%,
+    #a39193 30%,
+    #aa6f73 60%,
+    #eea990 85%,
+    #f6e0b5 100%);
+}
+
+/* ================= BLUR ================= */
+
+.blur{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(120px);
+    animation:move 8s infinite alternate ease-in-out;
+}
+
+.blur1{
+    width:420px;
+    height:420px;
+    background:#eea990;
+    top:-100px;
+    left:-100px;
+}
+
+.blur2{
+    width:420px;
+    height:420px;
+    background:#f6e0b5;
+    bottom:-100px;
+    right:-100px;
+}
+
+.blur3{
+    width:300px;
+    height:300px;
+    background:#aa6f73;
+    top:40%;
+    left:35%;
+}
+
+@keyframes move{
+    from{
+        transform:translateY(0px);
+    }
+    to{
+        transform:translateY(35px);
+    }
+}
+
+/* ================= FLOWERS ================= */
+
+.flower{
+    position:absolute;
+    font-size:50px;
+    animation:float 5s infinite alternate ease-in-out;
+    opacity:0.9;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0px) rotate(0deg);
+    }
+    to{
+        transform:translateY(-18px) rotate(6deg);
+    }
+}
+
+/* ================= SECTION ================= */
+
+section{
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+
+    width:100%;
+    max-width:1300px;
+
+    padding:70px;
+
+    border-radius:45px;
+
+    background:rgba(255,255,255,0.12);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,0.18);
+
+    box-shadow:
+    0 8px 40px rgba(0,0,0,0.12),
+    0 0 120px rgba(246,224,181,0.12);
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* ================= TITLES ================= */
+
+.main-title{
+
+    font-family:'Cinzel',serif;
+
+    font-size:95px;
+
+    color:#f6e0b5;
+
+    letter-spacing:10px;
+
+    margin-bottom:20px;
+}
+
+.title{
+
+    font-family:'Cinzel',serif;
+
+    font-size:70px;
+
+    color:#f6e0b5;
+
+    letter-spacing:5px;
+
+    margin-bottom:15px;
+}
+
+.subtitle{
+
+    color:#fff6ef;
+
+    font-size:24px;
+
+    letter-spacing:4px;
+
+    margin-bottom:30px;
+}
+
+.date{
+
+    color:#f6e0b5;
+
+    letter-spacing:4px;
+
+    margin-bottom:15px;
+
+    font-weight:700;
+}
+
+.age{
+
+    color:#fff6ef;
+
+    font-size:30px;
+
+    margin-bottom:25px;
+
+    font-weight:700;
+}
+
+/* ================= TEDDY ================= */
+
+.teddy{
+
+    font-size:100px;
+
+    margin:25px 0;
+
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+/* ================= MESSAGE ================= */
+
+.message{
+
+    max-width:950px;
+
+    margin:auto;
+
+    line-height:2.2;
+
+    color:#fff8f0;
+
+    font-size:18px;
+}
+
+/* ================= COUNTDOWN ================= */
+
+.countdown-title{
+
+    color:#f6e0b5;
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+    letter-spacing:3px;
+
+    font-weight:700;
+}
+
+.countdown{
+
+    font-size:65px;
+
+    font-weight:700;
+
+    color:#fff8f0;
+
+    margin-bottom:35px;
+}
+
+/* ================= BUTTONS ================= */
+
+.buttons{
+
+    margin-top:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+}
+
+button{
+
+    padding:18px 28px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+    135deg,
+    #aa6f73,
+    #eea990);
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    cursor:pointer;
+
+    transition:0.35s;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.15);
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    background:linear-gradient(
+    135deg,
+    #eea990,
+    #f6e0b5);
+
+    color:#66545e;
+}
+
+.locked{
+    opacity:0.5;
+    pointer-events:none;
+}
+
+/* ================= BOX ================= */
+
+.box{
+
+    display:none;
+
+    margin-top:35px;
+
+    padding:35px;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,0.12);
+
+    border:1px solid rgba(255,255,255,0.18);
+
+    line-height:2.1;
+
+    color:#fff8f0;
+
+    animation:fade 0.8s ease;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(20px) scale(0.98);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0px) scale(1);
+    }
+}
+
+/* ================= MEMORY ================= */
+
+.memory-card{
+
+    display:grid;
+
+    gap:20px;
+
+    margin-top:25px;
+}
+
+.memory{
+
+    padding:28px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,0.10);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    text-align:left;
+
+    transition:0.35s;
+}
+
+.memory:hover{
+    transform:translateY(-6px);
+}
+
+.memory h2{
+    color:#f6e0b5;
+    margin-bottom:10px;
+}
+
+.memory p{
+    color:#fff8f0;
+    line-height:2;
+}
+
+/* ================= PHOTO ================= */
+
+.photo{
+
+    width:220px;
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:30px;
+
+    margin-top:25px;
+
+    border:4px solid rgba(255,255,255,0.35);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.18);
+
+    animation:photoGlow 3s infinite alternate;
+}
+
+@keyframes photoGlow{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.03);
+    }
+}
+
+/* ================= HEARTS ================= */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-20px;
+
+    font-size:24px;
+
+    animation:fly 6s linear forwards;
+
+    pointer-events:none;
+}
+
+@keyframes fly{
+
+    from{
+        transform:translateY(0) scale(1);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-100vh) scale(2);
+        opacity:0;
+    }
+}
+
+/* ================= TYPEWRITER ================= */
+
+.typewriter{
+
+    margin-top:30px;
+
+    min-height:40px;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#f6e0b5;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+    .card{
+        padding:40px 22px;
+    }
+
+    .main-title{
+        font-size:48px;
+        letter-spacing:5px;
+    }
+
+    .title{
+        font-size:38px;
+    }
+
+    .subtitle{
+        font-size:16px;
+    }
+
+    .countdown{
+        font-size:38px;
+    }
+
+    .message{
+        font-size:15px;
+    }
+
+    .typewriter{
+        font-size:18px;
+    }
+
+    .photo{
+        width:170px;
+        height:170px;
+    }
+
+    .teddy{
+        font-size:70px;
+    }
+
+    button{
+        width:100%;
+        font-size:14px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= BACKGROUND ================= -->
+
+<div class="bg">
+    <div class="blur blur1"></div>
+    <div class="blur blur2"></div>
+    <div class="blur blur3"></div>
+</div>
+
+<!-- FLOWERS -->
+
+<div class="flower" style="top:5%;left:5%;">🌷</div>
+<div class="flower" style="top:12%;right:8%;">🌻</div>
+<div class="flower" style="bottom:8%;left:8%;">🌸</div>
+<div class="flower" style="bottom:10%;right:10%;">🌷</div>
+<div class="flower" style="top:40%;left:2%;">🌻</div>
+<div class="flower" style="top:45%;right:2%;">💐</div>
+
+<!-- ================= COUNTDOWN PAGE ================= -->
+
+<section id="countdownPage">
+
+<div class="card">
+
+<div class="main-title">
+ANCHAL ❤️
+</div>
+
+<div class="subtitle">
+A BEAUTIFUL SURPRISE IS WAITING ✨
+</div>
+
+<div class="countdown-title">
+🎂 COUNTDOWN TO 21 MAY 2026 🎂
+</div>
+
+<div class="countdown" id="countdown">
+00D : 00H : 00M : 00S
+</div>
+
+<button id="openBtn" class="locked">
+LOCKED UNTIL 12:00 AM 🔒
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= MAIN PAGE ================= -->
+
+<section id="birthdayPage" style="display:none;">
+
+<div class="card">
+
+<div class="date">
+21 MAY 2026
+</div>
+
+<div class="title">
+HAPPY BIRTHDAY
+</div>
+
+<div class="age">
+ANCHAL ❤️ NOW YOU ARE 25 YEARS OLD
+</div>
+
+<div class="teddy">
+🧸
+</div>
+
+<!-- ADD YOUR IMAGE HERE -->
+<!-- CHANGE photo.jpg TO YOUR IMAGE NAME -->
+
+<img src="photo.jpg" class="photo">
+
+<div class="message">
+
+YOU ARE THE MOST BEAUTIFUL PART OF MY LIFE 🌸✨<br><br>
+
+YOUR SMILE FEELS LIKE SUNSHINE 🌻  
+YOUR VOICE FEELS LIKE PEACE 🌙  
+AND YOUR PRESENCE MAKES EVERYTHING BEAUTIFUL ❤️<br><br>
+
+THANK YOU FOR EXISTING  
+AND FOR MAKING MY LIFE SPECIAL ✨
+
+</div>
+
+<div class="typewriter" id="typewriter"></div>
+
+<div class="buttons">
+
+<button onclick="showBox('loveBox')">
+💌 LOVE LETTER
+</button>
+
+<button onclick="showBox('promiseBox')">
+✨ PROMISE
+</button>
+
+<button onclick="showBox('futureBox')">
+🌙 OUR FUTURE
+</button>
+
+<button onclick="showBox('hugBox')">
+🧸 VIRTUAL HUG
+</button>
+
+<button onclick="showBox('flowerBox')">
+🌷 FLOWERS
+</button>
+
+<button onclick="showBox('wishBox')">
+🎂 BIRTHDAY WISH
+</button>
+
+<button onclick="showBox('memoryBox')">
+❤️ PAST MEMORIES
+</button>
+
+<button onclick="showBox('reasonBox')">
+💖 WHY I LOVE YOU
+</button>
+
+<button onclick="showBox('disneyBox')">
+🏰 26TH BIRTHDAY
+</button>
+
+</div>
+
+<!-- ================= BOXES ================= -->
+
+<div class="box" id="loveBox">
+
+DEAR ANCHAL ❤️<br><br>
+
+YOU ARE MY FAVORITE PERSON,  
+MY HAPPINESS,  
+AND THE MOST BEAUTIFUL PART OF MY LIFE 🌸✨
+
+</div>
+
+<div class="box" id="promiseBox">
+
+I PROMISE TO ALWAYS CARE FOR YOU ❤️<br><br>
+
+TO SUPPORT YOU,  
+TO STAY BESIDE YOU,  
+AND TO MAKE YOU SMILE EVERYDAY ✨
+
+</div>
+
+<div class="box" id="futureBox">
+
+I WANT MORE MEMORIES ❤️  
+MORE SUNSETS 🌙  
+MORE LAUGHTER 🌸  
+AND MANY MORE BIRTHDAYS WITH YOU ✨
+
+</div>
+
+<div class="box" id="hugBox">
+
+SENDING YOU THE BIGGEST VIRTUAL HUG 🧸❤️
+
+</div>
+
+<div class="box" id="flowerBox">
+
+🌷🌻🌸💐🌺🪷<br><br>
+
+THESE FLOWERS ARE FOR THE MOST BEAUTIFUL GIRL ❤️✨
+
+</div>
+
+<div class="box" id="wishBox">
+
+MAY YOUR LIFE ALWAYS STAY HAPPY ❤️<br><br>
+
+MAY YOUR SMILE NEVER FADE 🌻  
+AND MAY ALL YOUR DREAMS COME TRUE ✨
+
+</div>
+
+<div class="box" id="reasonBox">
+
+I LOVE YOU BECAUSE ❤️<br><br>
+
+YOUR HEART 🌸  
+YOUR KINDNESS 🌷  
+YOUR SMILE 🌻  
+YOUR VOICE 🌙  
+AND THE WAY YOU MAKE LIFE BEAUTIFUL ✨
+
+</div>
+
+<!-- ================= MEMORY ================= -->
+
+<div class="box" id="memoryBox">
+
+<div class="memory-card">
+
+<div class="memory">
+<h2>🌸 FIRST CONVERSATION</h2>
+<p>
+I STILL REMEMBER HOW SPECIAL IT FELT TALKING TO YOU FOR THE FIRST TIME ❤️
+</p>
+</div>
+
+<div class="memory">
+<h2>🌙 LATE NIGHT TALKS</h2>
+<p>
+THOSE RANDOM CONVERSATIONS BECAME MY FAVORITE PART OF THE DAY 🌷
+</p>
+</div>
+
+<div class="memory">
+<h2>🌻 YOUR SMILE</h2>
+<p>
+YOUR SMILE HAS THE POWER TO MAKE BAD DAYS FEEL BEAUTIFUL ❤️
+</p>
+</div>
+
+<div class="memory">
+<h2>🧸 TODAY</h2>
+<p>
+TODAY IS ABOUT CELEBRATING YOU ✨  
+YOUR HEART ❤️  
+YOUR BEAUTY 🌸  
+YOUR HAPPINESS 🌻
+</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= DISNEY ================= -->
+
+<div class="box" id="disneyBox">
+
+🏰 DISNEYLAND 2027 ❤️✨<br><br>
+
+NEXT YEAR,  
+YOUR 26TH BIRTHDAY WILL BE EVEN MORE SPECIAL 🌸<br><br>
+
+DISNEYLAND ✨  
+MAGIC ✨  
+CASTLES ✨  
+FIREWORKS ✨  
+AND BEAUTIFUL MEMORIES TOGETHER ❤️
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+/* ================= COUNTDOWN ================= */
+
+const targetDate =
+new Date("May 21, 2026 00:00:00").getTime();
+
+const countdown =
+document.getElementById("countdown");
+
+const openBtn =
+document.getElementById("openBtn");
+
+function updateCountdown(){
+
+    const now =
+    new Date().getTime();
+
+    const distance =
+    targetDate - now;
+
+    if(distance <= 0){
+
+        countdown.innerHTML =
+        "🎉 IT'S TIME 🎉";
+
+        openBtn.innerHTML =
+        "OPEN YOUR GIFT 🎁";
+
+        openBtn.classList.remove("locked");
+
+        openBtn.onclick = openGift;
+
+        return;
+    }
+
+    const days =
+    Math.floor(distance / (1000*60*60*24));
+
+    const hours =
+    Math.floor((distance %
+    (1000*60*60*24))
+    /(1000*60*60));
+
+    const minutes =
+    Math.floor((distance %
+    (1000*60*60))
+    /(1000*60));
+
+    const seconds =
+    Math.floor((distance %
+    (1000*60))
+    /1000);
+
+    countdown.innerHTML =
+    `${days}D :
+     ${hours}H :
+     ${minutes}M :
+     ${seconds}S`;
+}
+
+setInterval(updateCountdown,1000);
+
+updateCountdown();
+
+/* ================= OPEN PAGE ================= */
+
+function openGift(){
+
+    document.getElementById("countdownPage")
+    .style.display="none";
+
+    document.getElementById("birthdayPage")
+    .style.display="flex";
+
+    hearts();
+    burst();
+}
+
+/* ================= TYPEWRITER ================= */
+
+const texts = [
+"🌸 YOU ARE MY FAVORITE PERSON.",
+"🌻 YOU MAKE MY WORLD BEAUTIFUL.",
+"🧸 YOU ARE MY HAPPINESS.",
+"❤️ HAPPY BIRTHDAY ANCHAL."
+];
+
+let line = 0;
+let char = 0;
+
+function typing(){
+
+    const target =
+    document.getElementById("typewriter");
+
+    if(char < texts[line].length){
+
+        target.innerHTML +=
+        texts[line].charAt(char);
+
+        char++;
+
+        setTimeout(typing,70);
+
+    }else{
+
+        setTimeout(()=>{
+
+            target.innerHTML = "";
+
+            line = (line+1)%texts.length;
+
+            char = 0;
+
+            typing();
+
+        },1800);
+    }
+}
+
+typing();
+
+/* ================= BOX ================= */
+
+function hideBoxes(){
+
+    document.querySelectorAll(".box")
+    .forEach(box=>{
+        box.style.display="none";
+    });
+}
+
+function showBox(id){
+
+    hideBoxes();
+
+    document.getElementById(id)
+    .style.display="block";
+
+    burst();
+    hearts();
+}
+
+/* ================= HEARTS ================= */
+
+function hearts(){
+
+    for(let i=0;i<40;i++){
+
+        let heart =
+        document.createElement("div");
+
+        heart.className = "heart";
+
+        heart.innerHTML =
+        ["❤️","🌸","🌷","🌻","✨","💖"]
+        [Math.floor(Math.random()*6)];
+
+        heart.style.left =
+        Math.random()*100+"vw";
+
+        heart.style.fontSize =
+        (Math.random()*20+18)+"px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },6000);
+    }
+}
+
+/* ================= CONFETTI ================= */
+
+function burst(){
+
+    for(let i=0;i<90;i++){
+
+        let dot =
+        document.createElement("div");
+
+        dot.style.position="fixed";
+
+        dot.style.width="10px";
+        dot.style.height="10px";
+
+        dot.style.borderRadius="50%";
+
+        dot.style.background =
+        `hsl(${Math.random()*360},100%,75%)`;
+
+        dot.style.left="50%";
+        dot.style.top="50%";
+
+        dot.style.zIndex="999";
+
+        document.body.appendChild(dot);
+
+        const x =
+        (Math.random()-0.5)*1200;
+
+        const y =
+        (Math.random()-0.5)*1200;
+
+        dot.animate([
+            {
+                transform:"translate(0,0)",
+                opacity:1
+            },
+            {
+                transform:
+                `translate(${x}px,${y}px)`,
+                opacity:0
+            }
+        ],{
+            duration:2200
+        });
+
+        setTimeout(()=>{
+            dot.remove();
+        },2200);
+    }
+}
+
+</script>
+
+</body>
+</html>
